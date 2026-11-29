@@ -90,6 +90,31 @@ export const works: Work[] = [
     links: [],
   },
   {
+    id: "comicdownloader",
+    name: "ComicDownloader",
+    tagline: "Python + PyQt6 打造的桌面漫画下载器",
+    description:
+      "单文件 exe 开箱即用的漫画下载与阅读工具。多站点插件式解析、批量下载与断点续传、本地书架与内置阅读器，全程与 AI 结对开发，配 625 个测试用例保障。",
+    cover: "/works/comicdownloader.png",
+    category: "工具",
+    status: "已发布",
+    stack: ["Python", "PyQt6", "SQLite", "PyInstaller"],
+    updated: "2026-11",
+    preview: "https://github.com/Moyufan/comic",
+    links: [
+      {
+        label: "GitHub 源码",
+        url: "https://github.com/Moyufan/comic",
+        external: true,
+      },
+      {
+        label: "开发文章",
+        url: "/blog/comicdownloader/",
+        external: false,
+      },
+    ],
+  },
+  {
     id: "this-blog",
     name: "Moyu's Blog",
     tagline: "这个暗黑笔记本风格的个人博客",
