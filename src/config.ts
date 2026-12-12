@@ -56,7 +56,7 @@ export default {
     clarity: false,
     // Cloudflare Web Analytics 的 token；留空表示不启用。
     // 在 Cloudflare 面板 → Web Analytics → 站点 → 复制 token 填到这里即可。
-    cloudflare: "",
+    cloudflare: "a31d1197bd0cac5444710c48e96b076c",
   },
 
   social: {
