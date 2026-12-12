@@ -1,9 +1,9 @@
 export default {
   site: {
     title: "Moyu's Blog",
-    subtitle: "暗黑笔记 | 二次元随笔",
-    description: "Moyu 的个人博客，暗黑笔记本风格，二次元、随笔、杂记",
-    keywords: "Moyu, 二次元, 博客, 番剧, 随笔",
+    subtitle: "笔记 | 随笔",
+    description: "个人博客，笔记、随笔、杂记",
+    keywords: " 博客, 番剧, 随笔",
     author: "Moyu",
     language: "zh-CN",
   },
